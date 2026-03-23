@@ -1,4 +1,4 @@
-# Домашнее задание к занятию "`Название занятия`" - `Фамилия и имя студентки`
+# Домашнее задание к занятию "`Gitlab`" - `Ксения Павленко`
 
 ### Задание 1
 
@@ -40,10 +40,10 @@ docker run -d --name gitlab-runner --restart always \
 2. Карточка раннера с параметрами и статусом `online`.
 
 Скриншот 1 к заданию 1:
-![Runner в проекте](img/image.png)
+![Runner в проекте](image.png)
 
 Скриншот 2 к заданию 1:
-![Статус runner](<img/image copy.png>)
+![Статус runner](<image copy.png>)
 
 
 ---
@@ -93,10 +93,10 @@ build:
 ```
 
 Скриншот 1 к заданию 2:
-![Успешный pipeline](<img/image copy 2.png>)
+![Успешный pipeline](<image copy 2.png>)
 
 Скриншот 2 к заданию 2:
-![Стадии pipeline](<img/image copy 3.png>)
+![Стадии pipeline](<image copy 3.png>)
 
 Скриншот 3 к заданию 2:
-![Детали сборки](<img/image copy 4.png>)
+![Детали сборки](<image copy 4.png>)
